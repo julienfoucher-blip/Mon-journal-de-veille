@@ -78,3 +78,31 @@ Il faut se renseigner car le code évolue en permanence, des functions peuvent d
 **Ce que je vais faire et vérifier**
 
 Regarder sur les sites de W3C ou de TC39 l'évolution des languages de programmation que j'utilise.
+
+# 30/11/2026 : Faille XSS
+
+**Ce que j'ai appris**
+
+1-une injection, c’est une donnée envoyée par l’utilisateur qui est interprétée comme une commande (SQL, système, HTML ou JavaScript) ; le XSS en est une forme, dans le navigateur. 
+
+2-Règles applicables au projet : afficher toute donnée avec textContent (« safe sinks ») ; ne jamais mettre une donnée extérieure dans innerHTML ; valider les saisies.
+
+**Vulnérable si :**
+
+- Les données du l'utilisateur ne sont pas vérifiées ou filtrées
+- des données malvveillantes sont potentioellement utilisées ou concaténées, utilisaées
+
+
+**Ce qu'il faut faire**
+
+Eviter d'utiliser le innerHTML qui pourrais parmettre d'exploiter cette faille.
+Ne pas permettre à une commande exterieure d'être utilisée
+
+**Pourquoi est-ce utile en tant que développeur**
+
+La sécurité des utilisateurs et de leurs données est primordiale tout comme les données sensible d'un site (il ne faut pas permettre à qui que ce soit d'accéder à quelconque mot de passe, API de paiement par exemple etc...)
+
+**Ce que je vais faire et vérifier**
+
+NE PAS UTILISER LE innerHTML
+Vérifier aux entrées pour les utilisateurs (zones ou l'on pourrais injecter du code) comme les formulaires etc...
