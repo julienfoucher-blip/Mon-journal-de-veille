@@ -106,3 +106,47 @@ La sécurité des utilisateurs et de leurs données est primordiale tout comme l
 
 NE PAS UTILISER LE innerHTML
 Vérifier aux entrées pour les utilisateurs (zones ou l'on pourrais injecter du code) comme les formulaires etc...
+
+# 04/12/2026 : Faille XSS
+
+**Ce que j'ai appris**
+
+Les cookies sont des données transmise au site notamment le fireprinting (l'identifiant unique de l'utilisatuer selon les paramètres de son navigateur), les pixels invisible ou web bug
+mais aussi les cookies HHTP ou flash
+
+Ils sont lus à l'utilisation du site web ou application peut importe son tye (ordinateur, téléphone, tablette etc...) tant qu'elle est connéctée à internet
+
+Il nécessite le consentement préalable de l'utilisateur et à chaque connexion au site ou application c'est-à-dire que si l'utiisateur quitte le site et revient, la demande de consentement doit être faite.
+La demande en elle-même doit être visible et simple à comprendre et clairement dire pourquoi elle va être utilisée
+Si le consentement est refusé par l'utilisateur, les données ne peuvent être déposés ou lu sur l'appareil de l'utilisateur
+
+Cette obligation s'applique à
+- aux responsable du ou des traitements qui déposent les traçeurs (article 82 de la loi informatique et liberté)
+
+- aux éditeurs de sites web et d'applications mobiles ;
+- aux régies publicitaires ;
+- aux réseaux sociaux qui fournissent des modules de partage sur les réseaux sociaux.
+
+En ce qui concerne les traceurs non soumis au consentement, on peut évoquer :
+
+- les traceurs conservant le choix exprimé par les utilisateurs sur le dépôt de traceurs ;
+- les traceurs destinés à l’authentification auprès d’un service, y compris ceux visant à assurer la sécurité du mécanisme d’authentification, par exemple en limitant les tentatives
+d’accès robotisées ou inattendues ;
+- les traceurs destinés à garder en mémoire le contenu d’un panier d’achat sur un site marchand ou à facturer, à l’utilisateur, le(s) produit(s) et/ou service(s) acheté(s) ;
+- les traceurs de personnalisation de l'interface utilisateur (par exemple, pour le choix de la langue ou de la présentation d’un service), lorsqu’une telle personnalisation
+constitue un élément intrinsèque et attendu du service ;
+- les traceurs permettant l'équilibrage de la charge des équipements concourant à un service de communication ;
+- les traceurs permettant aux sites payants de limiter l’accès gratuit à un échantillon de contenu demandé par les utilisateurs (quantité prédéfinie et/ou sur une période limitée) ;
+- certains traceurs de mesure d’audience dès lors qu’ils respectent certaines conditions.
+
+**Ce qu'il faut faire**
+
+Toujours afficher une page avec la demande de consentement de l'utilisateur et ce que va faire les traçeurs.
+
+**Pourquoi est-ce utile en tant que développeur**
+
+Nous devons repecter le choix des utilisateurs d'accepter ou non les cookies (traçauers)
+
+**Ce que je vais faire et vérifier**
+
+- Vérifier que mon site ou application demande bien le consentement de l'utilisateur pour l'utilisation de ses données
