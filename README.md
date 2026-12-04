@@ -107,7 +107,7 @@ La sécurité des utilisateurs et de leurs données est primordiale tout comme l
 NE PAS UTILISER LE innerHTML
 Vérifier aux entrées pour les utilisateurs (zones ou l'on pourrais injecter du code) comme les formulaires etc...
 
-# 04/12/2026 : Faille XSS
+# 04/12/2026 : Cookies (traçeurs) reglement de la CNIL et RGPD
 
 **Ce que j'ai appris**
 
