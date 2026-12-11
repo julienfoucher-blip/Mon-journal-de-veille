@@ -150,3 +150,24 @@ Nous devons repecter le choix des utilisateurs d'accepter ou non les cookies (tr
 **Ce que je vais faire et vérifier**
 
 - Vérifier que mon site ou application demande bien le consentement de l'utilisateur pour l'utilisation de ses données
+
+## 11/12/2026 — Une page HTTPS qui appelle une api
+
+- **Source** : [MIXED CONTENT](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Mixed_content)
+- **Ce que j'ai appris** : deux ou trois phrases, avec vos mots.
+
+Mixed content est un mélange entre du HTTP ou des éléménts non sécurisés du HTTP (non sécurisé) et du HTTPS (sécurisé)
+
+Il faut faire un upgrade content qui passe en HTTPS pour chiffrer et sécuriser mais également il existe le blockable content qui créer un canal, les
+élements sécurisés sont envoyés dans ce canal ou bloqués ce qui sécurise pour les utilisateurs, évite la casse des pages et bloque absolument tous les élements non sécurisés
+
+Nous pouvons faire une uopgrade content qui passe d'une requête non sécurisée à une requête sécurisée (HTTP au HTTPS)
+
+- **Pourquoi c'est utile pour un développeur web** : une phrase.
+
+Il faut absolument garder les données sécurisés pour l'utilisateur et ne pas utiliser du HTTP ou des élements non sécurisés comme le InnerHTML (cf semaine précédente).
+Regrader à ce que des élements non sécurisés ne soit oas dans une page sécurisée.
+
+- **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
+
+Vérifier si le site est bien en HTTPS (sécurisé) et qu'aucun élements non sécurisés ne soit dans la page
