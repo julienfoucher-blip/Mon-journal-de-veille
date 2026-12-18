@@ -171,3 +171,20 @@ Regrader à ce que des élements non sécurisés ne soit oas dans une page sécu
 - **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
 
 Vérifier si le site est bien en HTTPS (sécurisé) et qu'aucun élements non sécurisés ne soit dans la page
+
+## 18/12/2026 — Fin de version NodeJS (End of Life (EOL))
+
+- **Source** : [End-Of-Life (EOL)](https://nodejs.org/en/about/eol) — site ou auteur (en anglais si possible)
+- **Ce que j'ai appris** : deux ou trois phrases, avec vos mots.
+
+Groupe 2 : « When a version reaches End-Of-Life, it means that it will no longer receive updates, including security patches » ; risques : des failles qui ne seront jamais corrigées, des outils qui cessent de fonctionner;
+conseil : la section Upgrade to the latest LTS Node.js (OpenJS Foundation, s. d.-b). Liste des mises à jour de sécurité : le 04/12/2026, l’annonce la plus récente (publiée le 02/12) prévoyait des mises à jour pour le mercredi 09/12/2026 : la relire le matin même, avec ses versions concernées (OpenJS Foundation, s. d.-a).
+node --version : la version installée en semaine 2 était la 24.21.0 ; un poste en v20 ou plus ancienne est en fin de vie : réinstaller la LTS depuis la page Download (semaine 2), chez soi, après la séance. Revérifier les trois adresses et le tableau avant la séance
+
+- **Pourquoi c'est utile pour un développeur web** : une phrase.
+
+Toujours avoir ses outils de développement à jour est important pour travailler en sécurité 
+
+- **Ce que je vais faire ou vérifier** : une action concrète (réglage, habitude, lecture).
+
+Toujours vérifier que mes outils (NodeJS par exemple) soit à jour
